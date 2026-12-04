@@ -95,3 +95,7 @@ code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 스트림릿 주소: https://yukata-nrqhn52regftuccpru98vt.streamlit.app/
 포스터 주소: https://prtimes.jp/main/html/rd/p/000000008.000073489.html
 - https://prtimes.jp/main/html/rd/p/000000024.000073489.html
+
+## 포스터
+[209_이쁜이 공쥬 핑크퐁 하츄핑 이쁜이 공듀들의 저승이의 왕국(김은아,안시연,이승주).pdf](https://github.com/user-attachments/files/35850951/209_.pdf)
+
