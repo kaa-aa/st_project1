@@ -93,3 +93,5 @@ code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 
 ## 배포(선택)
 스트림릿 주소: https://yukata-nrqhn52regftuccpru98vt.streamlit.app/
+포스터 주소: https://prtimes.jp/main/html/rd/p/000000008.000073489.html
+- https://prtimes.jp/main/html/rd/p/000000024.000073489.html
